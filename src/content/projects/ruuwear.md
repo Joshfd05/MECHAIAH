@@ -6,12 +6,12 @@ outcome: A shop of its own, live at ruuwear.lk
 role: Mechaiah designed and built the RuuWear shop, from the pages customers see to the tools the owners use to run it.
 summary: RuuWear trusted us with the whole shop, from the pages customers see to the tools the owners use every day.
 lede: The whole shop, from the pages customers see to the tools the owners use every day.
-problem: RuuWear is a Sri Lankan clothing label that needed a shop of its own on the web. Customers had to be able to look through the range, choose a colour and size, and place an order without friction. The owners needed a private side of the same site, where they could keep the catalogue, follow each order, and hear from customers, without handing the shop to a third-party marketplace.
+problem: A clothing label needed a shop of its own, where people could look, choose, and order.
 urlLabel: ruuwear.lk
 built: |-
-  A complete online store, live at ruuwear.lk. Shoppers browse by category, search, save pieces, and check out as a guest or with an account. Each product shows its photos, colours, and sizes, and the cart leads to a clear checkout with bank transfer or cash on delivery. After an order, the customer gets an order number and, for a bank transfer, the details they need to pay, including a direct way to send the receipt on WhatsApp.
-
-  The owners run the shop from a private dashboard. They add and update products, photos, and stock, set the bank details and delivery fee, and follow every order from the shop to the courier to the customer's door. A new order can alert them on their phone. Messages from the contact page sit in the same place, ready to answer. Accounts, password resets, and the shop's own email all sit under the RuuWear name.
+  Customers browse the range and place an order.
+  They pay by bank transfer or cash on delivery.
+  The owners look after products, orders, and messages.
 url: https://ruuwear.lk
 shots:
   - src: /projects/ruuwear/ruuwear_hero.webp

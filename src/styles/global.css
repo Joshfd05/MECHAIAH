@@ -429,8 +429,8 @@ h3 {
 .process article,
 .value-grid article,
 .approach-grid article,
+.case-brief article,
 .quote-form,
-.pager a,
 .band,
 .fan__dock {
   border: 1px solid var(--glass-edge);
@@ -445,14 +445,16 @@ h3 {
 .preview-card,
 .process article,
 .value-grid article,
-.approach-grid article {
+.approach-grid article,
+.case-brief article {
   border-radius: 28px;
 }
 
 .line,
 .process article,
 .value-grid article,
-.approach-grid article {
+.approach-grid article,
+.case-brief article {
   padding: 1.35rem 1.35rem 1.45rem;
 }
 
@@ -618,6 +620,33 @@ h3 {
 
 .page-head .btn {
   margin-top: 1.6rem;
+}
+
+.case-live {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 0.55rem 0.55rem 0.55rem 1.15rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass);
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+}
+
+.case-live > span:first-child {
+  color: var(--sage);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.case-live .btn {
+  margin-top: 0;
 }
 
 .chapter {
@@ -1262,6 +1291,51 @@ h3 {
   }
 }
 
+.case-brief {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 1rem;
+}
+
+.case-brief h2 {
+  font-size: 1.45rem;
+  margin-bottom: 0.7rem;
+}
+
+.case-brief p,
+.case-brief li {
+  color: var(--mist-soft);
+}
+
+.case-brief ul {
+  display: grid;
+  gap: 0.7rem;
+  list-style: none;
+  padding: 0;
+}
+
+.case-brief li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.case-brief li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.38rem;
+  height: 0.38rem;
+  border-radius: 50%;
+  background: var(--sage);
+}
+
+.case-role {
+  margin-top: 1rem;
+  color: var(--mist-soft);
+  max-width: 62ch;
+}
+
 .case-row {
   display: grid;
   grid-template-columns: 11rem 1fr;
@@ -1284,29 +1358,34 @@ h3 {
 }
 
 .pager {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.8rem;
-  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem;
+  margin-top: 2.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--line);
 }
 
 .pager a {
-  display: block;
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
   text-decoration: none;
-  padding: 1.05rem 1.15rem;
-  border-radius: 22px;
 }
 
 .pager a span {
-  display: block;
   color: var(--sage);
   font-size: 0.78rem;
+  font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  margin-bottom: 0.3rem;
 }
 
 .pager a strong {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   font-family: var(--display);
   font-size: 1.35rem;
   font-weight: 700;
@@ -1315,10 +1394,16 @@ h3 {
 
 .pager a:last-child {
   text-align: right;
+  justify-items: end;
 }
 
 .pager a:only-child {
   text-align: left;
+  justify-items: start;
+}
+
+.pager a:hover strong {
+  color: #fff;
 }
 
 .contact-layout {
@@ -1626,13 +1711,9 @@ h3 {
 @media (max-width: 720px) {
   .offer,
   .case-row,
-  .form-grid,
-  .pager {
+  .case-brief,
+  .form-grid {
     grid-template-columns: 1fr;
-  }
-
-  .pager a:last-child {
-    text-align: left;
   }
 
   .case-cover {
