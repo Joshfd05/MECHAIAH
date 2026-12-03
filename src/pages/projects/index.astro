@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ProjectFan from "../../components/ProjectFan.astro";
-import { comingSoon } from "../../data/site";
 import { getProjects } from "../../lib/projects";
 
 const projects = await getProjects();
@@ -9,7 +8,7 @@ const projects = await getProjects();
 
 <BaseLayout
   title="Projects"
-  description="Selected work from Mechaiah: FlowStock and Workloader. RuuWear is coming soon at ruuwear.lk."
+  description="Selected work from Mechaiah: FlowStock, Workloader, and RuuWear, live at ruuwear.lk."
 >
   <header class="page-head">
     <p class="kicker">Projects</p>
@@ -19,7 +18,4 @@ const projects = await getProjects();
     </p>
   </header>
   <ProjectFan projects={projects} />
-  <p class="coming-note">
-    {comingSoon.name} is coming soon at<a href={comingSoon.href}>{comingSoon.label}</a>.
-  </p>
 </BaseLayout>

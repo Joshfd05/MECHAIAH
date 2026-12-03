@@ -1014,17 +1014,6 @@ h3 {
   font-size: 0.9rem;
 }
 
-.coming-note {
-  margin-top: 1.75rem;
-  max-width: 42rem;
-  color: var(--mist-soft);
-}
-
-.coming-note a {
-  margin-left: 0.28em;
-  color: var(--mist);
-}
-
 .shot-stack {
   position: relative;
   height: 360px;

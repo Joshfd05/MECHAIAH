@@ -1,18 +1,15 @@
 ---
-# Hidden until the shop is live. The projects fan, home cards, and case page
-# stay off the site. The coming-soon line points at ruuwear.lk.
 title: RuuWear
 slug: ruuwear
-published: false
 tagline: Selected work
-outcome: A shop of its own, launching soon at ruuwear.lk
-role: Selected work for Mechaiah
+outcome: A shop of its own, live at ruuwear.lk
+role: Mechaiah designed and built the RuuWear shop, from the pages customers see to the tools the owners use to run it.
 summary: RuuWear trusted us with the whole shop, from the pages customers see to the tools the owners use every day.
 lede: The whole shop, from the pages customers see to the tools the owners use every day.
 problem: RuuWear is a Sri Lankan clothing label that needed a shop of its own on the web. Customers had to be able to look through the range, choose a colour and size, and place an order without friction. The owners needed a private side of the same site, where they could keep the catalogue, follow each order, and hear from customers, without handing the shop to a third-party marketplace.
-urlLabel: Launching soon at ruuwear.lk
+urlLabel: ruuwear.lk
 built: |-
-  A complete online store, launching soon at ruuwear.lk. Shoppers browse by category, search, save pieces, and check out as a guest or with an account. Each product shows its photos, colours, and sizes, and the cart leads to a clear checkout with bank transfer or cash on delivery. After an order, the customer gets an order number and, for a bank transfer, the details they need to pay, including a direct way to send the receipt on WhatsApp.
+  A complete online store, live at ruuwear.lk. Shoppers browse by category, search, save pieces, and check out as a guest or with an account. Each product shows its photos, colours, and sizes, and the cart leads to a clear checkout with bank transfer or cash on delivery. After an order, the customer gets an order number and, for a bank transfer, the details they need to pay, including a direct way to send the receipt on WhatsApp.
 
   The owners run the shop from a private dashboard. They add and update products, photos, and stock, set the bank details and delivery fee, and follow every order from the shop to the courier to the customer's door. A new order can alert them on their phone. Messages from the contact page sit in the same place, ready to answer. Accounts, password resets, and the shop's own email all sit under the RuuWear name.
 url: https://ruuwear.lk
@@ -46,12 +43,12 @@ shots:
     label: Cart
     note: The cart drawn over the page, with what was added and a way to checkout.
   - src: /projects/ruuwear/ruuwear_checkout_page.png
-    alt: RuuWear cart page
-    label: Checkout
+    alt: RuuWear cart page with delivery and proceed to checkout
+    label: Cart page
     note: The cart on its own, with the delivery line and the way on.
   - src: /projects/ruuwear/ruuwear_order_confirmation.png
-    alt: RuuWear order and payment
-    label: Order
+    alt: RuuWear checkout with bank transfer and cash on delivery
+    label: Checkout
     note: The order, and the choice to pay by bank transfer or cash on delivery.
   - src: /projects/ruuwear/ruuwear_userprofile.png
     alt: RuuWear sign in and account
@@ -61,6 +58,6 @@ shots:
     alt: RuuWear footer
     label: Footer
     note: Where to get in touch, read about the shop, and follow RuuWear.
-order: 1
+order: 3
 motif: wear
 ---

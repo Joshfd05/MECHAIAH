@@ -18,6 +18,8 @@ built: |-
   The plan was shaped around a real week, not a wishlist. The first question was what a person needs to see on a Monday morning: what is due, what can wait, and what needs a nudge. Screens followed that order. Today comes first. Projects hold the longer pieces of work. The calendar holds the dates. When a week goes off track, dates can be moved and the rest of the plan shifts with them, instead of starting the list again. Each account stays separate, so one person's deadlines are not mixed with another's.
 
   Someone using it can open the app and know what to do next, see which project is falling behind, and trust that a deadline will show up before the day arrives.
+url: https://workloader.vercel.app/
+urlLabel: workloader.vercel.app
 stack: []
 shots:
   - src: /projects/workloader/workloader_hero.png
