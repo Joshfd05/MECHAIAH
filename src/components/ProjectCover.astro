@@ -1,8 +1,8 @@
 ---
 import ResponsiveImage from "./ResponsiveImage.astro";
-import ruuwear from "../assets/projects/ruuwear.png";
-import workloader from "../assets/projects/workloader.png";
-import flowstock from "../assets/projects/Flowstock.png";
+import ruuwear from "../assets/projects/ruuwear.webp";
+import workloader from "../assets/projects/workloader.webp";
+import flowstock from "../assets/projects/Flowstock.webp";
 
 interface Props {
   motif: "wear" | "work" | "stock";
@@ -27,10 +27,10 @@ const cover = motif === "wear" ? ruuwear : motif === "work" ? workloader : flows
   <ResponsiveImage
     src={cover}
     alt=""
-    widths={[160, 480, 800, 1200]}
+    widths={[160, 480, 800]}
     sizes={sizes}
-    quality={90}
-    avifQuality={68}
+    quality={80}
+    avifQuality={55}
     priority={priority}
     loading={loading}
   />

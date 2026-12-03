@@ -20,8 +20,8 @@ const frames = shots.map((shot) => ({
 }));
 const portrait = frames.length > 0 && frames.every(({ image }) => image.height > image.width);
 const shotSizes = portrait
-  ? "(max-width: 860px) 56vw, 280px"
-  : "(max-width: 720px) 92vw, (prefers-reduced-motion: reduce) min(1120px, 92vw), 480px";
+  ? "(max-width: 860px) 32vw, 210px"
+  : "(max-width: 720px) 46vw, 480px";
 
 function offsetFor(index: number, count: number) {
   let offset = index;
@@ -51,12 +51,13 @@ function offsetFor(index: number, count: number) {
           <ResponsiveImage
             src={image}
             alt=""
-            widths={[640, 960, 1440]}
+            widths={[480, 800]}
             sizes={shotSizes}
-            quality={85}
-            avifQuality={62}
+            quality={72}
+            avifQuality={48}
             priority={index === 0}
             lightbox
+            defer={away}
           />
           <span class="shot-stack__copy">
             <strong>{shot.label}</strong>
@@ -89,6 +90,16 @@ function offsetFor(index: number, count: number) {
     const items = [...root.querySelectorAll<HTMLButtonElement>("[data-shot]")];
     if (!lightbox || !frame) return;
 
+    function revealImage(item: HTMLElement) {
+      item.querySelectorAll("source").forEach((source) => {
+        if (source.dataset.srcset && !source.srcset) source.srcset = source.dataset.srcset;
+      });
+      const image = item.querySelector("img");
+      if (!image) return;
+      if (image.dataset.srcset && !image.srcset) image.srcset = image.dataset.srcset;
+      if (image.dataset.src && !image.getAttribute("src")) image.src = image.dataset.src;
+    }
+
     function select(selected: number) {
       items.forEach((item, index) => {
         const offset = offsetFor(index, selected, items.length);
@@ -97,6 +108,7 @@ function offsetFor(index: number, count: number) {
         item.setAttribute("aria-pressed", offset === 0 ? "true" : "false");
         item.setAttribute("aria-hidden", away ? "true" : "false");
         item.tabIndex = away ? -1 : 0;
+        if (!away) revealImage(item);
       });
     }
 

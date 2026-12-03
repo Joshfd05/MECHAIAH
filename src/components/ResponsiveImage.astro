@@ -11,6 +11,7 @@ interface Props {
   priority?: boolean;
   loading?: 'eager' | 'lazy';
   lightbox?: boolean;
+  defer?: boolean;
   class?: string;
 }
 
@@ -24,6 +25,7 @@ const {
   priority = false,
   loading,
   lightbox = false,
+  defer = false,
   class: className,
 } = Astro.props;
 
@@ -43,21 +45,23 @@ const avifSrcset = avif.map((image, index) => `${image.src} ${outWidths[index]}w
 const webpSrcset = webp.map((image, index) => `${image.src} ${outWidths[index]}w`).join(', ');
 const fallback = webp[webp.length - 1];
 
-const fullWidth = Math.min(src.width, 1920);
+const fullWidth = Math.min(src.width, 1280);
 const full =
   lightbox && fallback
-    ? await getImage({ src, width: fullWidth, format: 'webp', quality: Math.max(quality, 86) })
+    ? await getImage({ src, width: fullWidth, format: 'webp', quality: 78 })
     : null;
 
 const load = priority ? 'eager' : (loading ?? 'lazy');
 ---
 
 <picture class={className}>
-  <source type="image/avif" srcset={avifSrcset} sizes={sizes} />
-  <source type="image/webp" srcset={webpSrcset} sizes={sizes} />
+  <source type="image/avif" srcset={defer ? undefined : avifSrcset} data-srcset={defer ? avifSrcset : undefined} sizes={sizes} />
+  <source type="image/webp" srcset={defer ? undefined : webpSrcset} data-srcset={defer ? webpSrcset : undefined} sizes={sizes} />
   <img
-    src={fallback?.src}
-    srcset={webpSrcset}
+    src={defer ? undefined : fallback?.src}
+    srcset={defer ? undefined : webpSrcset}
+    data-src={defer ? fallback?.src : undefined}
+    data-srcset={defer ? webpSrcset : undefined}
     sizes={sizes}
     alt={alt}
     width={src.width}

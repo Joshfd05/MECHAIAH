@@ -1,6 +1,6 @@
 import type { ImageMetadata } from 'astro';
 
-const modules = import.meta.glob('../assets/projects/**/*.png', {
+const modules = import.meta.glob('../assets/projects/**/*.{png,webp}', {
   eager: true,
   import: 'default',
 }) as Record<string, ImageMetadata>;
