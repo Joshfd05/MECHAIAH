@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ResponsiveImage from "../components/ResponsiveImage.astro";
+import Reviews from "../components/Reviews.astro";
 import logo from "../assets/brand/logo-on-dark.png";
 import { processSteps, serviceLines, site } from "../data/site";
 ---
@@ -28,7 +29,7 @@ import { processSteps, serviceLines, site } from "../data/site";
         <ResponsiveImage
           class="hero-logo"
           src={logo}
-          alt="Mechaiah"
+          alt="Mechaiah logo"
           widths={[270, 540, 810]}
           sizes="270px"
           quality={90}
@@ -88,6 +89,8 @@ import { processSteps, serviceLines, site } from "../data/site";
       }
     </div>
   </section>
+
+  <Reviews />
 
   <section class="band" aria-labelledby="band-title">
     <h2 id="band-title">Tell us what you need built.</h2>

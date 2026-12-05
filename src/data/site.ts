@@ -5,6 +5,13 @@ export const site = {
   description:
     'Mechaiah designs and builds business websites and custom software.',
   sentence: 'We design and build business websites and custom software.',
+  /**
+   * Google Business Profile URL. Leave this as an empty string until the
+   * listing exists, then paste the real profile URL. It is added to
+   * Organization `sameAs` only when it is an http(s) URL.
+   * Do not invent a profile URL, address, or phone number.
+   */
+  googleBusinessProfile: '',
   socials: [
     { label: 'Instagram', href: 'https://www.instagram.com/mecha.iah/' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/mechaiah/' },

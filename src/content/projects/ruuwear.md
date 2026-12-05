@@ -15,31 +15,31 @@ built: |-
 url: https://ruuwear.lk
 shots:
   - src: /projects/ruuwear/ruuwear_hero.webp
-    alt: RuuWear shop header
+    alt: RuuWear shop header with the brand name and clothing ranges
     label: Hero
     note: The shop opens on the RuuWear name, with the ranges along the top.
   - src: /projects/ruuwear/ruuwear_four_sections.webp
-    alt: RuuWear range panels
+    alt: RuuWear clothing ranges set out as four large panels
     label: Ranges
     note: The ranges, set out as four large panels.
   - src: /projects/ruuwear/ruuwear_featured_section.webp
-    alt: RuuWear featured linen wear
+    alt: RuuWear featured linen wear, four pieces across
     label: Featured
     note: Linen wear, four pieces across, and a way through to the rest.
   - src: /projects/ruuwear/ruuwear_products_lineup.webp
-    alt: RuuWear product lineup with the tops menu open
+    alt: RuuWear linen product lineup with the tops menu open
     label: Products
     note: The linen range, with the tops menu open.
   - src: /projects/ruuwear/ruuwear_product_page.webp
-    alt: RuuWear product page
+    alt: RuuWear product page with colour, size, and a way into the cart
     label: Product
     note: One piece, with its colour, size, and a way into the cart.
   - src: /projects/ruuwear/ruuwear_wishlist.webp
-    alt: RuuWear wishlist
+    alt: RuuWear wishlist of pieces set aside to come back to
     label: Wishlist
     note: Pieces set aside, ready to come back to.
   - src: /projects/ruuwear/ruuwear_cart.webp
-    alt: RuuWear cart drawer
+    alt: RuuWear cart drawer with the pieces added and a way to checkout
     label: Cart
     note: The cart drawn over the page, with what was added and a way to checkout.
   - src: /projects/ruuwear/ruuwear_checkout_page.webp
@@ -51,11 +51,11 @@ shots:
     label: Checkout
     note: The order, and the choice to pay by bank transfer or cash on delivery.
   - src: /projects/ruuwear/ruuwear_userprofile.webp
-    alt: RuuWear sign in and account
+    alt: RuuWear sign-in and account page
     label: Account
     note: Sign in with RuuWear, or open an account.
   - src: /projects/ruuwear/ruuwear_footer.webp
-    alt: RuuWear footer
+    alt: RuuWear footer with contact, about the shop, and social links
     label: Footer
     note: Where to get in touch, read about the shop, and follow RuuWear.
 order: 3

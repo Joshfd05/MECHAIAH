@@ -21,12 +21,18 @@ const {
 } = Astro.props;
 
 const cover = motif === "wear" ? ruuwear : motif === "work" ? workloader : flowstock;
+const alt =
+  motif === "wear"
+    ? "RuuWear clothing shop website"
+    : motif === "work"
+      ? "Workloader task planner with a calendar and deadlines"
+      : "FlowStock app for distributor stock, truck trips, and shop bills";
 ---
 
 <div class="cover" data-motif={motif}>
   <ResponsiveImage
     src={cover}
-    alt=""
+    alt={alt}
     widths={[160, 480, 800]}
     sizes={sizes}
     quality={80}

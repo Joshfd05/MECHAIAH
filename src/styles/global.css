@@ -387,6 +387,42 @@ h3 {
   padding-top: 6.25rem;
 }
 
+.reviews__list {
+  display: flex;
+  flex-direction: column;
+  max-width: 44rem;
+}
+
+.reviews__quote {
+  margin: 0;
+  padding: 1.35rem 0 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.reviews__quote:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.reviews__quote p {
+  font-size: clamp(1.25rem, 2.1vw, 1.6rem);
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.reviews__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.9rem;
+  color: var(--sage);
+  font-size: 0.95rem;
+}
+
+.reviews__meta cite {
+  font-style: normal;
+  font-weight: 600;
+}
+
 .block__head {
   display: flex;
   justify-content: space-between;

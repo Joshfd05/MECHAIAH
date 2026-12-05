@@ -16,27 +16,27 @@ urlLabel: workloader.vercel.app
 stack: []
 shots:
   - src: /projects/workloader/workloader_hero.webp
-    alt: Workloader dashboard
+    alt: Workloader dashboard showing what is due, overdue, and finished today
     label: Dashboard
     note: The morning view, with what is due, overdue, and finished today.
   - src: /projects/workloader/workloader_tasks.webp
-    alt: Workloader task list
+    alt: Workloader task list grouped into overdue work and work due today
     label: Tasks
     note: Every open task, grouped by what is overdue and what is due today.
   - src: /projects/workloader/workloader_filtered_tasks.webp
-    alt: Workloader tasks with filters applied
+    alt: Workloader tasks filtered to urgent work due in the next few days
     label: Filtered tasks
     note: The list narrowed to urgent work due in the next few days.
   - src: /projects/workloader/workloader_quick_add.webp
-    alt: Workloader quick add dialog
+    alt: Workloader quick add dialog for writing down a task or an event
     label: Quick add
     note: A task or an event, written down without leaving the page.
   - src: /projects/workloader/workloader_calendar.webp
-    alt: Workloader calendar
+    alt: Workloader calendar with dated tasks and deadlines on the days they fall
     label: Calendar
     note: The month, with dated tasks and deadlines on the days they fall.
   - src: /projects/workloader/workloader_projects.webp
-    alt: Workloader projects
+    alt: Workloader projects showing how much of each project's work is done
     label: Projects
     note: Each project, and how much of its work is already done.
 order: 2

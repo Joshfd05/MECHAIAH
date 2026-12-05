@@ -1,0 +1,54 @@
+---
+import { publishedReviews, reviewsJsonLd } from "../data/reviews";
+
+const homepage = new URL("/", Astro.site ?? Astro.url).href;
+const items = publishedReviews();
+const jsonLd = reviewsJsonLd(homepage);
+
+function ratingValue(rating: number | undefined) {
+  if (typeof rating !== "number" || !Number.isInteger(rating)) return undefined;
+  if (rating < 1 || rating > 5) return undefined;
+  return rating;
+}
+
+function formatDate(iso: string) {
+  const date = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(date.getTime())) return iso;
+  return new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(date);
+}
+---
+
+{
+  items.length > 0 && jsonLd && (
+    <section class="block reviews" aria-labelledby="reviews-title">
+      <div class="block__head">
+        <div>
+          <p class="kicker">Reviews</p>
+          <h2 class="section-title" id="reviews-title">What clients say.</h2>
+        </div>
+      </div>
+      <div class="reviews__list">
+        {items.map((review) => {
+          const rating = ratingValue(review.rating);
+          return (
+            <blockquote class="reviews__quote">
+              <p>{review.body.trim()}</p>
+              <footer class="reviews__meta">
+                <cite>{review.author.trim()}</cite>
+                {review.project && <span>{review.project}</span>}
+                {rating && <span>Rated {rating} out of 5</span>}
+                {review.date && <time datetime={review.date}>{formatDate(review.date)}</time>}
+              </footer>
+            </blockquote>
+          );
+        })}
+      </div>
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+    </section>
+  )
+}

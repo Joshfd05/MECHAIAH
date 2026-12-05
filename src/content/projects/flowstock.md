@@ -14,36 +14,36 @@ built: |-
 order: 1
 motif: stock
 shots:
-  - src: /projects/flowstock/03-dashboard.webp
+  - src: /projects/flowstock/flowstock-owner-dashboard.webp
     alt: FlowStock owner dashboard with summary cards, an active trip, and low stock
     label: Dashboard
     note: Summary cards, active trips, and low stock on one screen.
-  - src: /projects/flowstock/04-stock.webp
+  - src: /projects/flowstock/flowstock-inventory-stock-list.webp
     alt: FlowStock stock list with a restock banner and stock badges
     label: Stock
     note: The restock banner and the stock badges.
-  - src: /projects/flowstock/08-trip-detail.webp
-    alt: FlowStock trip detail
+  - src: /projects/flowstock/flowstock-delivery-trip-detail.webp
+    alt: FlowStock delivery trip detail showing how a truck trip is set up
     label: Trip
     note: How a trip works.
-  - src: /projects/flowstock/09-trip-truck-stock.webp
+  - src: /projects/flowstock/flowstock-truck-stock-loaded-remaining-sold.webp
     alt: FlowStock truck stock with loaded, remaining, and sold for each item
     label: Truck stock
     note: Loaded, remaining, and sold for each item.
-  - src: /projects/flowstock/22-bill-detail.webp
+  - src: /projects/flowstock/flowstock-admin-bill-detail.webp
     alt: FlowStock bill with line items, the total, and Print PDF
     label: Bill
     note: The line items, the total, and Print PDF.
-  - src: /projects/flowstock/03-home.webp
+  - src: /projects/flowstock/flowstock-rep-home-active-trip.webp
     alt: FlowStock rep home with the active trip and truck stock
     label: Rep
     note: The rep's view, with the active trip and truck stock.
-  - src: /projects/flowstock/08-create-bill-add-from-truck.webp
+  - src: /projects/flowstock/flowstock-rep-add-bill-lines-from-truck.webp
     alt: FlowStock rep adding bill lines from the truck
     label: New bill
     note: Billing straight from the truck.
-  - src: /projects/flowstock/11-bill-detail.webp
-    alt: FlowStock bill as the rep sees it
+  - src: /projects/flowstock/flowstock-rep-bill-detail.webp
+    alt: FlowStock bill as the sales rep sees it, with the line items closed
     label: Rep bill
     note: The same bill, closed on the rep's side.
 ---
