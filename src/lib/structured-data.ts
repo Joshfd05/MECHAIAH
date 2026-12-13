@@ -1,6 +1,19 @@
 import { serviceLines, site } from '../data/site';
 
 /**
+ * Preferred site name for Google Search. Emit this on the homepage only.
+ */
+export function websiteJsonLd(homepage: string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: site.name,
+    alternateName: 'Mechaiah Software Studio',
+    url: homepage,
+  };
+}
+
+/**
  * Organization + ProfessionalService for the studio.
  * Location is country only: the site says Sri Lanka and nothing more specific.
  * No street, phone, or profile URL is invented. The Google Business Profile
